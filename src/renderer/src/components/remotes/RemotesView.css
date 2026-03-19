@@ -1,0 +1,114 @@
+.remotes-view {
+  padding: 16px;
+  max-width: 800px;
+}
+
+.remotes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.remotes-header h3 {
+  font-size: 16px;
+}
+
+.remotes-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 12px;
+}
+
+.remotes-btn:hover {
+  background: var(--bg-hover);
+}
+
+.remotes-add {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.remotes-input {
+  padding: 6px 10px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  font-size: 13px;
+  width: 180px;
+}
+
+.remotes-url-input {
+  flex: 1;
+}
+
+.remotes-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.remotes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.remotes-item {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px;
+}
+
+.remotes-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.remotes-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.remotes-item-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.remotes-item-actions button {
+  padding: 3px 10px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.remotes-item-actions button:hover {
+  background: var(--bg-hover);
+}
+
+.remotes-urls {
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+}
+
+.remotes-url-label {
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-right: 4px;
+}
+
+.remotes-empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-muted);
+}

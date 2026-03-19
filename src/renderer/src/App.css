@@ -1,0 +1,44 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  overflow: auto;
+  background: var(--bg-primary);
+}
+
+.error-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: var(--danger-light);
+  color: var(--danger);
+  font-size: 13px;
+  border-top: 1px solid var(--danger);
+}
+
+.error-bar button {
+  background: none;
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  padding: 2px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+}
+
+.error-bar button:hover {
+  background: var(--danger);
+  color: var(--text-inverse);
+}

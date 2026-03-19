@@ -1,0 +1,164 @@
+.blame-view {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.blame-toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.blame-file-input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-family: var(--font-mono);
+}
+
+.blame-file-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.blame-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 12px;
+}
+
+.blame-btn:hover {
+  background: var(--bg-hover);
+}
+
+.blame-error {
+  padding: 8px 12px;
+  background: var(--danger-light);
+  color: var(--danger);
+  font-size: 13px;
+}
+
+.blame-loading {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.blame-content {
+  flex: 1;
+  overflow: auto;
+}
+
+.blame-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.blame-row {
+  border-bottom: 1px solid var(--border-light);
+}
+
+.blame-row:hover {
+  background: var(--bg-hover);
+}
+
+.blame-info {
+  display: flex;
+  gap: 8px;
+  padding: 2px 8px;
+  white-space: nowrap;
+  min-width: 280px;
+  color: var(--text-muted);
+  font-size: 11px;
+  border-right: 1px solid var(--border-light);
+}
+
+.blame-hash {
+  font-family: var(--font-mono);
+  color: var(--accent);
+}
+
+.blame-author {
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.blame-line-no {
+  text-align: right;
+  padding: 2px 8px;
+  color: var(--text-muted);
+  user-select: none;
+  min-width: 40px;
+  border-right: 1px solid var(--border-light);
+}
+
+.blame-code {
+  padding: 2px 8px;
+  font-family: var(--font-mono);
+  white-space: pre;
+}
+
+.blame-history {
+  flex: 1;
+  overflow: auto;
+  padding: 8px;
+}
+
+.blame-history-item {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-light);
+  cursor: pointer;
+}
+
+.blame-history-item:hover {
+  background: var(--bg-hover);
+}
+
+.blame-history-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.blame-history-message {
+  font-size: 13px;
+  font-weight: 500;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.blame-history-sha {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.blame-history-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.blame-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-muted);
+  font-size: 13px;
+}

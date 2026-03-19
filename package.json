@@ -1,0 +1,31 @@
+{
+  "name": "srctreealt",
+  "version": "1.0.0",
+  "description": "Lightweight cross-platform Git GUI client",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "package": "electron-builder"
+  },
+  "keywords": ["git", "gui", "electron"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "diff2html": "^3.4.56",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "simple-git": "^3.33.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.7.0",
+    "electron": "^41.0.3",
+    "electron-builder": "^26.8.1",
+    "electron-vite": "^5.0.0",
+    "typescript": "^5.9.3"
+  }
+}

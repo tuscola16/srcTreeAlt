@@ -1,0 +1,8 @@
+.commit-graph {
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.commit-graph canvas {
+  display: block;
+}

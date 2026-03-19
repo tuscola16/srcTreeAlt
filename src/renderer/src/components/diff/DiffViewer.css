@@ -1,0 +1,142 @@
+.diff-viewer {
+  font-size: 13px;
+}
+
+.diff-controls {
+  display: flex;
+  gap: 4px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.diff-mode-btn {
+  padding: 4px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.diff-mode-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.diff-mode-btn:hover:not(.active) {
+  background: var(--bg-hover);
+}
+
+.diff-empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.diff-file {
+  margin-bottom: 2px;
+}
+
+.diff-file-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+  background: var(--bg-tertiary);
+  font-size: 12px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.diff-file-name {
+  font-family: var(--font-mono);
+}
+
+.diff-stats {
+  display: flex;
+  gap: 8px;
+}
+
+.diff-stat-add {
+  color: var(--success);
+}
+
+.diff-stat-del {
+  color: var(--danger);
+}
+
+.diff-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.diff-table td {
+  padding: 0 8px;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.diff-line-no {
+  width: 40px;
+  min-width: 40px;
+  text-align: right;
+  color: var(--text-muted);
+  user-select: none;
+  padding-right: 8px;
+  border-right: 1px solid var(--border-light);
+}
+
+.diff-line-prefix {
+  width: 16px;
+  text-align: center;
+  user-select: none;
+  color: var(--text-muted);
+}
+
+.diff-line-add {
+  background: var(--diff-add-bg);
+}
+
+.diff-line-add .diff-line-content {
+  background: var(--diff-add-bg);
+}
+
+.diff-line-remove {
+  background: var(--diff-remove-bg);
+}
+
+.diff-line-remove .diff-line-content {
+  background: var(--diff-remove-bg);
+}
+
+.diff-line-hunk {
+  background: var(--diff-hunk-bg);
+  color: var(--text-muted);
+}
+
+.diff-line-empty {
+  background: var(--bg-secondary);
+}
+
+.diff-table-sbs .diff-line-content {
+  width: 50%;
+}
+
+.diff-word-highlight-add {
+  background: rgba(22, 163, 74, 0.3);
+  border-radius: 2px;
+}
+
+.diff-word-highlight-del {
+  background: rgba(220, 38, 38, 0.3);
+  border-radius: 2px;
+}
+
+mark.diff-word-highlight-add,
+mark.diff-word-highlight-del {
+  color: inherit;
+}

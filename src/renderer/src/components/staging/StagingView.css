@@ -1,0 +1,210 @@
+.staging-view {
+  height: 100%;
+}
+
+.staging-panels {
+  display: flex;
+  height: 100%;
+}
+
+.staging-left {
+  width: 350px;
+  min-width: 280px;
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.staging-right {
+  flex: 1;
+  overflow: auto;
+}
+
+.staging-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.staging-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+  background: var(--bg-tertiary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.staging-section-header button,
+.staging-section-actions button {
+  padding: 2px 8px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.staging-section-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.staging-section-header button:hover,
+.staging-section-actions button:hover {
+  background: var(--bg-hover);
+}
+
+.staging-file-list {
+  flex: 1;
+  overflow: auto;
+}
+
+.staging-file {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.staging-file:hover {
+  background: var(--bg-hover);
+}
+
+.staging-file.selected {
+  background: var(--accent-light);
+}
+
+.staging-status {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 1px 4px;
+  border-radius: 2px;
+  min-width: 60px;
+  text-align: center;
+}
+
+.status-M { color: var(--warning); }
+.status-A, .status-\\? { color: var(--success); }
+.status-D { color: var(--danger); }
+
+.staging-filename {
+  flex: 1;
+  font-family: var(--font-mono);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.staging-file-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.staging-file button {
+  padding: 1px 6px;
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 10px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.1s;
+}
+
+.staging-file:hover button {
+  opacity: 1;
+}
+
+.btn-danger {
+  color: var(--danger) !important;
+  border-color: var(--danger) !important;
+}
+
+.staging-empty {
+  padding: 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.staging-commit-area {
+  padding: 8px 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.staging-branch-info {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.staging-commit-input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  font-size: 13px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.staging-commit-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.staging-commit-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+
+.staging-amend-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.staging-commit-btn {
+  padding: 6px 20px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.staging-commit-btn:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.staging-commit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.staging-no-diff {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-muted);
+  font-size: 13px;
+}
